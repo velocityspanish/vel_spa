@@ -19231,9 +19231,30 @@
       "transliteration": "Di-lo en voz al-ta, sien-te el pro-gre-so.",
       "category": "Motivation",
       "generated_at": "2026-11-29T11:09:16.416911"
+    },
+    {
+      "english": "Be kind, and it will come back.",
+      "spanish": "Sé amable, y vuelve.",
+      "transliteration": "Sé a-ma-ble, y vuel-ve.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T18:28:52.245187"
+    },
+    {
+      "english": "Ask softly, and doors open easier.",
+      "spanish": "Pregunta con calma, y todo se abre.",
+      "transliteration": "Pre-gun-ta con cal-ma, y to-do se a-bre.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T18:28:52.245201"
+    },
+    {
+      "english": "I’m listening, go on, please.",
+      "spanish": "Te es-cu-cho, sigue, por fa-vor.",
+      "transliteration": "Te es-cu-cho, si-gue, por fa-vor.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T18:28:52.245202"
     }
   ],
-  "last_updated": "2026-11-29T11:09:16.416913",
+  "last_updated": "2026-11-29T18:28:52.245203",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
