@@ -19294,9 +19294,30 @@
       "transliteration": "Te es-PER-o, a-BLA con KAL-ma.",
       "category": "Growth",
       "generated_at": "2026-11-30T12:32:12.037486"
+    },
+    {
+      "english": "I forgive you, and that’s enough.",
+      "spanish": "Te perdono, y eso es suficiente.",
+      "transliteration": "Te PER-do-no, y ESO es su-fi-SIEN-te",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-30T23:06:05.160165"
+    },
+    {
+      "english": "Forgive them, move forward, breathe slowly.",
+      "spanish": "Perdónalos, sigue adelante, respira despacio.",
+      "transliteration": "Per-DÓ-na-los, si-GUE a-de-LAN-te, res-pi-RA DES-pa-cio",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-30T23:06:05.160175"
+    },
+    {
+      "english": "I’m choosing peace over keeping the grudge.",
+      "spanish": "Elijo la paz en vez del rencor.",
+      "transliteration": "E-LI-jo la PAZ en VEZ del ren-COR",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-30T23:06:05.160177"
     }
   ],
-  "last_updated": "2026-11-30T12:32:12.037488",
+  "last_updated": "2026-11-30T23:06:05.160179",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
