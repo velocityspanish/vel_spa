@@ -19378,9 +19378,30 @@
       "transliteration": "Un sim-ple gra-cias me-jo-ra su di-a",
       "category": "Joy",
       "generated_at": "2026-12-02T07:32:30.035787"
+    },
+    {
+      "english": "Take a break, you’ll learn faster.",
+      "spanish": "Toma un descanso, aprenderás más rápido.",
+      "transliteration": "To-ma un des-can-so, a-pren-de-rás más rá-pi-do.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T17:19:21.260074"
+    },
+    {
+      "english": "Relax, speak slowly, and keep going.",
+      "spanish": "Tranquilo, habla despacio y sigue.",
+      "transliteration": "Tran-qui-lo, a-bla des-pa-cio y si-gue.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T17:19:21.260087"
+    },
+    {
+      "english": "Your mistakes help, don’t fear them.",
+      "spanish": "Tus errores ayudan, no les tengas miedo.",
+      "transliteration": "Tus e-rro-res ayu-dan, no les ten-gas mie-do.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T17:19:21.260088"
     }
   ],
-  "last_updated": "2026-12-02T07:32:30.035790",
+  "last_updated": "2026-12-02T17:19:21.260090",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
