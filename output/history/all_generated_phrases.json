@@ -19462,9 +19462,30 @@
       "transliteration": "Oo-sah EH-stah frah-seh, teh KAL-mah moo-cho",
       "category": "Purpose",
       "generated_at": "2026-12-03T21:24:39.130998"
+    },
+    {
+      "english": "Thanks for being so considerate, today.",
+      "spanish": "Gracias por ser tan considerado hoy.",
+      "transliteration": "Grah-sias por ser tan con-si-de-RA-do hoy",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T03:41:08.734223"
+    },
+    {
+      "english": "I see your effort, keep going gently.",
+      "spanish": "Veo tu esfuerzo, sigue con calma.",
+      "transliteration": "Veo tu es-FWER-so, si-gue con KAL-ma",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T03:41:08.734237"
+    },
+    {
+      "english": "You can take your time, no rush.",
+      "spanish": "Puedes tomarte tu tiempo, sin prisa.",
+      "transliteration": "PUE-des to-mar-te tu TIEM-po, sin PREE-sa",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T03:41:08.734239"
     }
   ],
-  "last_updated": "2026-12-03T21:24:39.131000",
+  "last_updated": "2026-12-04T03:41:08.734242",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
