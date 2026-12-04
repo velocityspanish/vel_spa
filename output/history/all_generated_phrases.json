@@ -19504,9 +19504,30 @@
       "transliteration": "SI-gue a-de-lan-te, tu men-SA-he es lo mas im-por-TAN-te",
       "category": "Creativity",
       "generated_at": "2026-12-04T10:58:19.474263"
+    },
+    {
+      "english": "You’ve got this, keep going.",
+      "spanish": "Tú puedes, sigue adelante.",
+      "transliteration": "Too pwe-des, si-ghe a-delan-teh.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:41:04.744800"
+    },
+    {
+      "english": "Say it, even if it’s imperfect.",
+      "spanish": "Di esto, aunque no salga perfecto.",
+      "transliteration": "Dih es-toh, aun-que noh sal-gah per-fek-toh.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:41:04.744814"
+    },
+    {
+      "english": "Relax, Spanish will come naturally.",
+      "spanish": "Tranquilo, el español llega solo.",
+      "transliteration": "Tran-kee-loh, el es-pañol leh-gah so-loh.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:41:04.744816"
     }
   ],
-  "last_updated": "2026-12-04T10:58:19.474266",
+  "last_updated": "2026-12-04T18:41:04.744818",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
