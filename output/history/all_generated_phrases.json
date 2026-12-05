@@ -19567,9 +19567,30 @@
       "transliteration": "La PRAK-tee-kah pe-QUEHN-ya kreh-ah KON-fyan-sah REAL, tran-KEE-lo",
       "category": "Hope",
       "generated_at": "2026-12-05T11:18:22.417931"
+    },
+    {
+      "english": "Say it slowly, you’re understood now.",
+      "spanish": "Di despacio, ya te entienden.",
+      "transliteration": "Dee des-PAH-see, ya te en-TYEN-den.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T18:37:14.611260"
+    },
+    {
+      "english": "Take a breath, then continue confidently.",
+      "spanish": "Respira, y sigue con confianza.",
+      "transliteration": "Res-PEE-ra, ee SIG-geh kohn kohn-FYAN-sah.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T18:37:14.611275"
+    },
+    {
+      "english": "That was good, try the next word.",
+      "spanish": "Eso estuvo bien, prueba la siguiente palabra.",
+      "transliteration": "E-so ES-tu-vo byen, PWEH-bah lah SYE-gyen-te pah-LAH-brah.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T18:37:14.611276"
     }
   ],
-  "last_updated": "2026-12-05T11:18:22.417933",
+  "last_updated": "2026-12-05T18:37:14.611278",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
