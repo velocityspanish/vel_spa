@@ -19609,9 +19609,30 @@
       "transliteration": "Kohn-fee-ah en tee, pweh-dess kohn es-toh",
       "category": "Courage",
       "generated_at": "2026-12-06T03:01:26.114607"
+    },
+    {
+      "english": "Breathe first, then speak your truth.",
+      "spanish": "Respira primero, y di tu verdad.",
+      "transliteration": "Res-pi-ra pri-me-ro, y di tu ver-dad.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T11:02:59.746538"
+    },
+    {
+      "english": "Let your thoughts soften, then respond.",
+      "spanish": "Deja que tus pensamientos se suavicen.",
+      "transliteration": "De-ja que tus pen-sa-mien-tos se sua-vi-si-quen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T11:02:59.746552"
+    },
+    {
+      "english": "Pause, and choose kinder words.",
+      "spanish": "Haz una pausa, elige palabras más amables.",
+      "transliteration": "A-zé u-na pau-sa, e-li-ge pa-la-bra-s más a-ma-bles.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T11:02:59.746554"
     }
   ],
-  "last_updated": "2026-12-06T03:01:26.114609",
+  "last_updated": "2026-12-06T11:02:59.746556",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
