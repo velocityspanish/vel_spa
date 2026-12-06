@@ -19588,9 +19588,30 @@
       "transliteration": "E-so ES-tu-vo byen, PWEH-bah lah SYE-gyen-te pah-LAH-brah.",
       "category": "Confidence",
       "generated_at": "2026-12-05T18:37:14.611276"
+    },
+    {
+      "english": "Say it, even if you feel shaky.",
+      "spanish": "Dilo, aunque te sientas inseguro.",
+      "transliteration": "Dee-loh, aun-keh teh syehn-tas een-seh-gooh-roh",
+      "category": "Courage",
+      "generated_at": "2026-12-06T03:01:26.114593"
+    },
+    {
+      "english": "Be bold, ask again with a smile.",
+      "spanish": "Sé valiente, pregunta otra vez con una sonrisa.",
+      "transliteration": "Seh bah-lyen-teh, preh-goon-tah o-tra vez con oo-nah so-ree-sah",
+      "category": "Courage",
+      "generated_at": "2026-12-06T03:01:26.114605"
+    },
+    {
+      "english": "Trust yourself, you can handle this.",
+      "spanish": "Confía en ti, puedes con esto.",
+      "transliteration": "Kohn-fee-ah en tee, pweh-dess kohn es-toh",
+      "category": "Courage",
+      "generated_at": "2026-12-06T03:01:26.114607"
     }
   ],
-  "last_updated": "2026-12-05T18:37:14.611278",
+  "last_updated": "2026-12-06T03:01:26.114609",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
