@@ -19630,9 +19630,30 @@
       "transliteration": "A-zé u-na pau-sa, e-li-ge pa-la-bra-s más a-ma-bles.",
       "category": "Mindfulness",
       "generated_at": "2026-12-06T11:02:59.746554"
+    },
+    {
+      "english": "Say it kindly, and mean it.",
+      "spanish": "Di esto con cariño, y en serio.",
+      "transliteration": "Di es-to con ca-ryño, i en se-rio",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T18:30:44.676244"
+    },
+    {
+      "english": "Try again, you’re doing better.",
+      "spanish": "Inténtalo otra vez, vas mejorando.",
+      "transliteration": "In-tén-ta-lo o-tra vez, vas me-ho-ran-do",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T18:30:44.676257"
+    },
+    {
+      "english": "Short phrases help, keep going.",
+      "spanish": "Las frases cortas ayudan, sigue.",
+      "transliteration": "Las fra-ses kor-tas a-yu-dan, si-gue",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T18:30:44.676258"
     }
   ],
-  "last_updated": "2026-12-06T11:02:59.746556",
+  "last_updated": "2026-12-06T18:30:44.676259",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
