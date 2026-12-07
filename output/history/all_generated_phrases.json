@@ -19651,9 +19651,30 @@
       "transliteration": "Las fra-ses kor-tas a-yu-dan, si-gue",
       "category": "Wisdom",
       "generated_at": "2026-12-06T18:30:44.676258"
+    },
+    {
+      "english": "Take your time, you’ve got this.",
+      "spanish": "Tómate tu tiempo, lo tienes.",
+      "transliteration": "To-MATE tu TIEM-po, lo tie-nes",
+      "category": "Patience",
+      "generated_at": "2026-12-07T03:05:15.966676"
+    },
+    {
+      "english": "It’s fine if it takes longer.",
+      "spanish": "Está bien si tarda un poco.",
+      "transliteration": "Es-ta BIEN si TAR-da un PO-co",
+      "category": "Patience",
+      "generated_at": "2026-12-07T03:05:15.966689"
+    },
+    {
+      "english": "Breathe, then try the sound again.",
+      "spanish": "Respira, y prueba ese sonido otra vez.",
+      "transliteration": "Res-PÍ-ra, y PUE-ba e-se SO-ni-do o-tra VEZ",
+      "category": "Patience",
+      "generated_at": "2026-12-07T03:05:15.966690"
     }
   ],
-  "last_updated": "2026-12-06T18:30:44.676259",
+  "last_updated": "2026-12-07T03:05:15.966692",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
