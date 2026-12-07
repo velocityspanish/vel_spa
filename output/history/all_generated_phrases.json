@@ -19693,9 +19693,30 @@
       "transliteration": "REH-pee-ra, ee dee lo OH-tra vez",
       "category": "Strength",
       "generated_at": "2026-12-07T12:17:46.970970"
+    },
+    {
+      "english": "Keep going, you’re almost finding it.",
+      "spanish": "Sigue, ya casi lo encuentras.",
+      "transliteration": "Si-gue, ya ca-si lo en-cuen-tas",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:33:25.374918"
+    },
+    {
+      "english": "Breathe, try again, it will click.",
+      "spanish": "Respira, inténtalo otra vez, encaja.",
+      "transliteration": "Res-pi-ra, in-tén-ta-lo o-tra vez, en-ca-ja",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:33:25.374931"
+    },
+    {
+      "english": "Small progress counts, even on hard days.",
+      "spanish": "El progreso pequeño cuenta, incluso en días difíciles.",
+      "transliteration": "El pro-gre-so pe-que-ño cuen-ta, in-clu-so en dí-as di-fí-ci-les",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:33:25.374932"
     }
   ],
-  "last_updated": "2026-12-07T12:17:46.970972",
+  "last_updated": "2026-12-07T23:33:25.374934",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
