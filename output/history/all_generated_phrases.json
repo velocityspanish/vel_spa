@@ -19756,9 +19756,30 @@
       "transliteration": "Con-ti-go, mis dí-as se ha-cen más li-ge-ros.",
       "category": "Love",
       "generated_at": "2026-12-08T13:45:54.331152"
+    },
+    {
+      "english": "Share a quick hello, make it easy.",
+      "spanish": "Comparte un saludo rápido, que sea fácil.",
+      "transliteration": "Komparté un saludó rápido, que sea fá- sil.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T21:44:28.974360"
+    },
+    {
+      "english": "Ask how they are, then listen.",
+      "spanish": "Pregunta cómo están, y escucha bien.",
+      "transliteration": "Pregun-ta cómo es-tán, y es- kus-ha bien.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T21:44:28.974373"
+    },
+    {
+      "english": "Say their name, it feels personal.",
+      "spanish": "Di su nombre, se siente personal.",
+      "transliteration": "Di su nom-bre, se sien-te per-so-nal.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T21:44:28.974375"
     }
   ],
-  "last_updated": "2026-12-08T13:45:54.331155",
+  "last_updated": "2026-12-08T21:44:28.974377",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
