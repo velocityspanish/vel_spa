@@ -19735,9 +19735,30 @@
       "transliteration": "So-nrie pri-me-ro, y todo se a-livia.",
       "category": "Positive Life",
       "generated_at": "2026-12-08T07:28:07.174623"
+    },
+    {
+      "english": "Say it, mi amor, and stay close.",
+      "spanish": "Dímelo, mi amor, y quédate cerca.",
+      "transliteration": "Dímelo, mi amor, i quédate cer-ca.",
+      "category": "Love",
+      "generated_at": "2026-12-08T13:45:54.331139"
+    },
+    {
+      "english": "I want you, here, right now.",
+      "spanish": "Te quiero, aquí, ahora mismo.",
+      "transliteration": "Te quie-ro, a-quí, a-ho-ra mis-mo.",
+      "category": "Love",
+      "generated_at": "2026-12-08T13:45:54.331150"
+    },
+    {
+      "english": "With you, my days feel lighter.",
+      "spanish": "Contigo, mis días se hacen más ligeros.",
+      "transliteration": "Con-ti-go, mis dí-as se ha-cen más li-ge-ros.",
+      "category": "Love",
+      "generated_at": "2026-12-08T13:45:54.331152"
     }
   ],
-  "last_updated": "2026-12-08T07:28:07.174624",
+  "last_updated": "2026-12-08T13:45:54.331155",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
