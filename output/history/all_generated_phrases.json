@@ -19777,9 +19777,30 @@
       "transliteration": "Di su nom-bre, se sien-te per-so-nal.",
       "category": "Friendship",
       "generated_at": "2026-12-08T21:44:28.974375"
+    },
+    {
+      "english": "Feel the joy in everyday moments.",
+      "spanish": "Siente la alegría en momentos cotidianos.",
+      "transliteration": "Siente la ah-lee-gree-ah en mo-men-tos co-ti-dia-nos.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T06:51:10.721789"
+    },
+    {
+      "english": "A kind hello can brighten everything.",
+      "spanish": "Un saludo amable puede iluminar todo.",
+      "transliteration": "Un sa-lu-do amah-bre pue-dei-loo-mi-nar too-do.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T06:51:10.721808"
+    },
+    {
+      "english": "Gratitude makes small days feel big.",
+      "spanish": "La gratitud hace grandes los días pequeños.",
+      "transliteration": "La gra-ti-tud ah-ce gran-des los di-as pe-que-ños.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T06:51:10.721809"
     }
   ],
-  "last_updated": "2026-12-08T21:44:28.974377",
+  "last_updated": "2026-12-09T06:51:10.721811",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
