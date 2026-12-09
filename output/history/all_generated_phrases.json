@@ -19798,9 +19798,30 @@
       "transliteration": "La gra-ti-tud ah-ce gran-des los di-as pe-que-ños.",
       "category": "Happiness",
       "generated_at": "2026-12-09T06:51:10.721809"
+    },
+    {
+      "english": "Be patient, it will click soon.",
+      "spanish": "Ten paciencia, pronto encajará.",
+      "transliteration": "Ten pa-SIEN-sia, pron-to en-KAY-a-ra",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:40:43.370029"
+    },
+    {
+      "english": "Practice a little, then pause, breathe.",
+      "spanish": "Practica un poco, luego descansa, respira.",
+      "transliteration": "Prak-TEE-ka un PO-ko, LUE-go des-KAN-sa, res-PEE-ra",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:40:43.370044"
+    },
+    {
+      "english": "Let it be messy, keep speaking.",
+      "spanish": "Que salga imperfecto, sigue hablando.",
+      "transliteration": "Ke SA-lga im-per-FEK-to, SIG-e ha-BLAN-do",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:40:43.370045"
     }
   ],
-  "last_updated": "2026-12-09T06:51:10.721811",
+  "last_updated": "2026-12-09T15:40:43.370047",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
