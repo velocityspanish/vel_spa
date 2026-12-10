@@ -19819,9 +19819,30 @@
       "transliteration": "Ke SA-lga im-per-FEK-to, SIG-e ha-BLAN-do",
       "category": "Patience",
       "generated_at": "2026-12-09T15:40:43.370045"
+    },
+    {
+      "english": "You’ve got this, just try again.",
+      "spanish": "Tú puedes, inténtalo otra vez.",
+      "transliteration": "Too puh-eh-des, in-TEN-tah-loh oh-tra rehz",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T00:33:38.241862"
+    },
+    {
+      "english": "Breathe, then say it slowly.",
+      "spanish": "Respira, y dilo despacio.",
+      "transliteration": "Reh-SPY-rah, ee dee-loh deh-PAH-see-oh",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T00:33:38.241875"
+    },
+    {
+      "english": "It’s okay if you pause, really.",
+      "spanish": "Está bien si haces una pausa.",
+      "transliteration": "Es-TÁ bee-en see ah-SEHS oo-nah POW-sah",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T00:33:38.241877"
     }
   ],
-  "last_updated": "2026-12-09T15:40:43.370047",
+  "last_updated": "2026-12-10T00:33:38.241879",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
