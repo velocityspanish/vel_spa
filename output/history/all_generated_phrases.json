@@ -19861,9 +19861,30 @@
       "transliteration": "Kon-sehn-trah-teh en el sim-hee-fee-KAH-doh, noh en grah-MAH-tee-kah per-FEK-tah",
       "category": "Success",
       "generated_at": "2026-12-10T10:14:12.212476"
+    },
+    {
+      "english": "Say it again, and it clicks.",
+      "spanish": "Di otra vez, y encaja.",
+      "transliteration": "Di o-tra vez, y en-ka-sa.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T17:26:51.743836"
+    },
+    {
+      "english": "Breathe, then answer with confidence.",
+      "spanish": "Respira, y contesta con confianza.",
+      "transliteration": "Res-pi-ra, y con-tes-ta con con-fian-sa.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T17:26:51.743851"
+    },
+    {
+      "english": "Ask for help, it's okay.",
+      "spanish": "Pide ayuda, no pasa nada.",
+      "transliteration": "Pi-de a-yu-da, no pa-sa na-da.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T17:26:51.743852"
     }
   ],
-  "last_updated": "2026-12-10T10:14:12.212478",
+  "last_updated": "2026-12-10T17:26:51.743853",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
