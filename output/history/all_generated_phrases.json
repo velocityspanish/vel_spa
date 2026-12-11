@@ -19903,9 +19903,30 @@
       "transliteration": "Prac-ti-ca hoy, y se sen-ti-rá más fá-cil",
       "category": "Motivation",
       "generated_at": "2026-12-11T03:02:26.792577"
+    },
+    {
+      "english": "I forgive you, so I can heal.",
+      "spanish": "Te perdono, para poder sanar.",
+      "transliteration": "Te per-DÓ-no, pa-ra po-DER sa-NAR",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T11:27:22.191844"
+    },
+    {
+      "english": "Forgive me, I didn’t mean it.",
+      "spanish": "Perdóname, no era mi intención.",
+      "transliteration": "Pehr-DO-na-me, no e-RA mi in-ten-SIÓN",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T11:27:22.191856"
+    },
+    {
+      "english": "Let’s drop the grudge, not each other.",
+      "spanish": "Soltemos el rencor, no a nosotros.",
+      "transliteration": "So-lte-MOS el ren-KOR, no a nos-OTROS",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T11:27:22.191857"
     }
   ],
-  "last_updated": "2026-12-11T03:02:26.792578",
+  "last_updated": "2026-12-11T11:27:22.191861",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
