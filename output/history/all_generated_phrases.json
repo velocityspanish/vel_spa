@@ -19882,9 +19882,30 @@
       "transliteration": "Pi-de a-yu-da, no pa-sa na-da.",
       "category": "Purpose",
       "generated_at": "2026-12-10T17:26:51.743852"
+    },
+    {
+      "english": "Keep going, even when you’re nervous.",
+      "spanish": "Sigue adelante, incluso cuando estás nervioso.",
+      "transliteration": "Si-gue a-delan-te, in-clu-so cuan-do es-tás ner-vio-so",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T03:02:26.792562"
+    },
+    {
+      "english": "Speak up, your words can surprise you.",
+      "spanish": "Habla claro, tus palabras pueden sorprenderte.",
+      "transliteration": "A-bla cla-ro, tus pa-la-bras pue-den sor-pren-der-te",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T03:02:26.792575"
+    },
+    {
+      "english": "Practice today, and it will feel easier.",
+      "spanish": "Practica hoy, y se sentirá más fácil.",
+      "transliteration": "Prac-ti-ca hoy, y se sen-ti-rá más fá-cil",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T03:02:26.792577"
     }
   ],
-  "last_updated": "2026-12-10T17:26:51.743853",
+  "last_updated": "2026-12-11T03:02:26.792578",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
