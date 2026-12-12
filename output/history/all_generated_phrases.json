@@ -19945,9 +19945,30 @@
       "transliteration": "Lahs POW-sas KOR-tas SOOe-nan nah-too-rah-lehs",
       "category": "Balance",
       "generated_at": "2026-12-11T18:48:50.633492"
+    },
+    {
+      "english": "Keep your chin up, you’ve got this.",
+      "spanish": "Mantén la barbilla alta, tú puedes.",
+      "transliteration": "ManTÉN la BARbiya alta, tú PO-deh-s",
+      "category": "Hope",
+      "generated_at": "2026-12-12T03:01:21.554170"
+    },
+    {
+      "english": "Every try counts, even if it’s messy.",
+      "spanish": "Cada intento cuenta, aunque salga mal.",
+      "transliteration": "Ka-DA IN-ten-to KUEN-ta, aUN-que saL-ga mal",
+      "category": "Hope",
+      "generated_at": "2026-12-12T03:01:21.554182"
+    },
+    {
+      "english": "Speak slowly, and it will get easier.",
+      "spanish": "Habla despacio, y será más fácil.",
+      "transliteration": "A-BLA des-PA-sio, i se-RÁS más FÁ-sil",
+      "category": "Hope",
+      "generated_at": "2026-12-12T03:01:21.554183"
     }
   ],
-  "last_updated": "2026-12-11T18:48:50.633494",
+  "last_updated": "2026-12-12T03:01:21.554184",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
