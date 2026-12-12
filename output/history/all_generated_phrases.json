@@ -19987,9 +19987,30 @@
       "transliteration": "Un sa-lu-do ka-lee-do pue-de kam-biar su dee-ah",
       "category": "Wisdom",
       "generated_at": "2026-12-12T11:45:29.823881"
+    },
+    {
+      "english": "Thanks for your help, I truly appreciate it.",
+      "spanish": "Gracias por tu ayuda, de verdad te aprecio.",
+      "transliteration": "Gra-sias por tu ayu-da, de ver-dad te a-pre-cio.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T17:30:10.069195"
+    },
+    {
+      "english": "Thank you for listening so kindly.",
+      "spanish": "Gracias por escucharme con tanta amabilidad.",
+      "transliteration": "Gra-sias por es-cu-char-me con tan-ta a-ma-bi-li-dad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T17:30:10.069212"
+    },
+    {
+      "english": "I really appreciate the time you took.",
+      "spanish": "De verdad aprecio el tiempo que tomaste.",
+      "transliteration": "De ver-dad a-pre-cio el tiem-po que to-mas-te.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T17:30:10.069214"
     }
   ],
-  "last_updated": "2026-12-12T11:45:29.823882",
+  "last_updated": "2026-12-12T17:30:10.069216",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
