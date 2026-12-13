@@ -20050,9 +20050,30 @@
       "transliteration": "Se-le-bra el pro-gre-so, no la per-fek-sion, hoy",
       "category": "Self Improvement",
       "generated_at": "2026-12-13T09:30:15.894829"
+    },
+    {
+      "english": "You’re doing great, I’m here.",
+      "spanish": "Lo estás haciendo genial, estoy aquí.",
+      "transliteration": "Loh es-tas-ee-en-do he-nyal, es-toy a-kee",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T16:47:04.142514"
+    },
+    {
+      "english": "That was really thoughtful of you.",
+      "spanish": "Eso fue muy considerado por tu parte.",
+      "transliteration": "E-so fue mwee koht-see-der-ah-do por too par-te",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T16:47:04.142529"
+    },
+    {
+      "english": "No te preocupes, tranquila, va bien.",
+      "spanish": "No te preocupes, tranquila, va bien.",
+      "transliteration": "No te preo-koo-pes, tran-kee-la, va byen",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T16:47:04.142530"
     }
   ],
-  "last_updated": "2026-12-13T09:30:15.894831",
+  "last_updated": "2026-12-13T16:47:04.142531",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
