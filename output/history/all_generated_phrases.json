@@ -20008,9 +20008,30 @@
       "transliteration": "De ver-dad a-pre-cio el tiem-po que to-mas-te.",
       "category": "Gratitude",
       "generated_at": "2026-12-12T17:30:10.069214"
+    },
+    {
+      "english": "You’ve got this, say it calmly.",
+      "spanish": "Tú puedes, dilo con calma.",
+      "transliteration": "Too pay-des, dee-lo con calma",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T01:47:32.488149"
+    },
+    {
+      "english": "Trust your ear, keep going.",
+      "spanish": "Confía en tu oído, sigue.",
+      "transliteration": "Kon-FEE-a en too OH-ee-do, SIG-geh",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T01:47:32.488167"
+    },
+    {
+      "english": "Relax, you’re making real progress.",
+      "spanish": "Tranquilo, estás avanzando de verdad.",
+      "transliteration": "Tran-KEE-lo, es-TAS av-an-SAN-do de VAY-dad",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T01:47:32.488169"
     }
   ],
-  "last_updated": "2026-12-12T17:30:10.069216",
+  "last_updated": "2026-12-13T01:47:32.488171",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
