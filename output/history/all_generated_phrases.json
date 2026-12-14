@@ -20092,9 +20092,30 @@
       "transliteration": "Si te a-to-ras, oo-sa oo-na fra-se sim-ple.",
       "category": "Creativity",
       "generated_at": "2026-12-14T01:33:31.437725"
+    },
+    {
+      "english": "Take one breath, then start again.",
+      "spanish": "Respira una vez, y empieza de nuevo.",
+      "transliteration": "Res-PI-ra u-na VEZ, y em-PJE-sa de NUE-vo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T09:54:39.998135"
+    },
+    {
+      "english": "Relax your shoulders, speak more gently.",
+      "spanish": "Relaja los hombros, habla con calma.",
+      "transliteration": "Re-LA-ha los HOM-bros, a-BLA con KAL-ma",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T09:54:39.998151"
+    },
+    {
+      "english": "Slow your pace, let words arrive.",
+      "spanish": "Baja el ritmo, deja que lleguen.",
+      "transliteration": "BA-ha el RIT-mo, de-ja que lle-GUEN",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T09:54:39.998152"
     }
   ],
-  "last_updated": "2026-12-14T01:33:31.437726",
+  "last_updated": "2026-12-14T09:54:39.998155",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
