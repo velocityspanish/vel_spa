@@ -20113,9 +20113,30 @@
       "transliteration": "BA-ha el RIT-mo, de-ja que lle-GUEN",
       "category": "Mindfulness",
       "generated_at": "2026-12-14T09:54:39.998152"
+    },
+    {
+      "english": "You belong here, say hello first.",
+      "spanish": "Tú perteneces aquí, di hola primero.",
+      "transliteration": "Tu per-tene-ses a-kee, dee ola pri-me-ro.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T18:25:16.242135"
+    },
+    {
+      "english": "Go ahead, ask how to get there.",
+      "spanish": "Adelante, pregunta cómo llegar allá.",
+      "transliteration": "A-de-lan-te, pre-gun-ta có-mo lle-gar a-yaa.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T18:25:16.242149"
+    },
+    {
+      "english": "It’s okay, take your time speaking.",
+      "spanish": "Está bien, tómate tu tiempo al hablar.",
+      "transliteration": "Es-ta bien, tó-ma-te tu tiem-po al a-blar.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T18:25:16.242150"
     }
   ],
-  "last_updated": "2026-12-14T09:54:39.998155",
+  "last_updated": "2026-12-14T18:25:16.242152",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
