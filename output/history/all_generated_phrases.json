@@ -20155,9 +20155,30 @@
       "transliteration": "Qué-da-te a-quí, tu men-te pue-de des-kan-sar.",
       "category": "Inner Peace",
       "generated_at": "2026-12-15T07:18:36.812479"
+    },
+    {
+      "english": "Keep going, you’re improving every day.",
+      "spanish": "Sigue adelante, mejoras cada día.",
+      "transliteration": "Si-gue a-délan-te, me-jo-ras ca-da dí-a",
+      "category": "Strength",
+      "generated_at": "2026-12-15T15:57:45.906092"
+    },
+    {
+      "english": "Try it again, even if it’s hard.",
+      "spanish": "Prueba otra vez, aunque sea difícil.",
+      "transliteration": "Prue-ba o-tra vez, aun-que sea di-fí-cil",
+      "category": "Strength",
+      "generated_at": "2026-12-15T15:57:45.906108"
+    },
+    {
+      "english": "Breathe in, then speak with confidence.",
+      "spanish": "Respira, y habla con confianza.",
+      "transliteration": "Res-pí-ra, y a-bla con con-fian-za",
+      "category": "Strength",
+      "generated_at": "2026-12-15T15:57:45.906109"
     }
   ],
-  "last_updated": "2026-12-15T07:18:36.812480",
+  "last_updated": "2026-12-15T15:57:45.906111",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
