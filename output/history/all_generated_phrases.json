@@ -20134,9 +20134,30 @@
       "transliteration": "Es-ta bien, tó-ma-te tu tiem-po al a-blar.",
       "category": "Courage",
       "generated_at": "2026-12-14T18:25:16.242150"
+    },
+    {
+      "english": "Inhale slowly, let go of control.",
+      "spanish": "Inhala despacio, suelta el control.",
+      "transliteration": "Iná-la des-pa-cio, suél-ta el kon-trol.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T07:18:36.812461"
+    },
+    {
+      "english": "Exhale, and soften your worries.",
+      "spanish": "Exhala, y suaviza tus preocupaciones.",
+      "transliteration": "Eks-ha-la, i su-a-vi-sa tus pre-oku-pa-sio-nes.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T07:18:36.812477"
+    },
+    {
+      "english": "Be here, your mind can rest.",
+      "spanish": "Quédate aquí, tu mente puede descansar.",
+      "transliteration": "Qué-da-te a-quí, tu men-te pue-de des-kan-sar.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T07:18:36.812479"
     }
   ],
-  "last_updated": "2026-12-14T18:25:16.242152",
+  "last_updated": "2026-12-15T07:18:36.812480",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
