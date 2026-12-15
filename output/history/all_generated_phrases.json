@@ -20176,9 +20176,30 @@
       "transliteration": "Res-pí-ra, y a-bla con con-fian-za",
       "category": "Strength",
       "generated_at": "2026-12-15T15:57:45.906109"
+    },
+    {
+      "english": "Be brave, ask for help today.",
+      "spanish": "Atrévete, pide ayuda hoy.",
+      "transliteration": "A-TRE-ve-te, PEH-de a-YOO-da OHY",
+      "category": "Growth",
+      "generated_at": "2026-12-15T22:20:06.615808"
+    },
+    {
+      "english": "Practice a little, then move on.",
+      "spanish": "Practica un poco, y sigue.",
+      "transliteration": "Prak-TEE-ka oon PO-ko, ee SYEH-ghe",
+      "category": "Growth",
+      "generated_at": "2026-12-15T22:20:06.615823"
+    },
+    {
+      "english": "Say it clearly, and you’ll be fine.",
+      "spanish": "Dilo claro, y estarás bien.",
+      "transliteration": "DEE-lo KLA-ro, ee es-ta-RAS BYEN",
+      "category": "Growth",
+      "generated_at": "2026-12-15T22:20:06.615824"
     }
   ],
-  "last_updated": "2026-12-15T15:57:45.906111",
+  "last_updated": "2026-12-15T22:20:06.615826",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
