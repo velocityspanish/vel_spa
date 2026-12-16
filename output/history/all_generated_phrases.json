@@ -20260,9 +20260,30 @@
       "transliteration": "Ya no lo cargo más.",
       "category": "Forgiveness",
       "generated_at": "2026-12-16T13:49:02.637698"
+    },
+    {
+      "english": "You’re improving, one word at a time.",
+      "spanish": "Estás mejorando, una palabra a la vez.",
+      "transliteration": "Es-TÁS me-ho-RAN-do, u-na PA-la a la VEZ",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T19:47:32.949038"
+    },
+    {
+      "english": "Say it again, feel the rhythm.",
+      "spanish": "Repítelo, siente el ritmo.",
+      "transliteration": "Re-PÍ-te-lo, sien-te el RÍ-tmo",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T19:47:32.949051"
+    },
+    {
+      "english": "Keep going, you’re doing great.",
+      "spanish": "Sigue, lo estás haciendo muy bien.",
+      "transliteration": "SÍ-gue, lo es-TÁS ha-CIEN-do MUY BÍ-en",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T19:47:32.949052"
     }
   ],
-  "last_updated": "2026-12-16T13:49:02.637700",
+  "last_updated": "2026-12-16T19:47:32.949054",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
