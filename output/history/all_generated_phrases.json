@@ -20197,9 +20197,30 @@
       "transliteration": "DEE-lo KLA-ro, ee es-ta-RAS BYEN",
       "category": "Growth",
       "generated_at": "2026-12-15T22:20:06.615824"
+    },
+    {
+      "english": "Say hello, and you start smiling too.",
+      "spanish": "Di hola, y también sonríes tú.",
+      "transliteration": "Di o-lah, ee tamb-yen so-nye-ses tu",
+      "category": "Joy",
+      "generated_at": "2026-12-16T04:39:44.854949"
+    },
+    {
+      "english": "Try “por favor”, it makes everything lighter.",
+      "spanish": "Di “por favor”, y todo se siente más ligero.",
+      "transliteration": "Di por fa-VOR, ee todo se sien-te mas LIE-hero",
+      "category": "Joy",
+      "generated_at": "2026-12-16T04:39:44.854965"
+    },
+    {
+      "english": "Offer a warm greeting, and relax.",
+      "spanish": "Ofrece un saludo cálido, y respira.",
+      "transliteration": "O-fre-se un sa-LOO-do KA-lee-do, ee res-PI-ra",
+      "category": "Joy",
+      "generated_at": "2026-12-16T04:39:44.854966"
     }
   ],
-  "last_updated": "2026-12-15T22:20:06.615826",
+  "last_updated": "2026-12-16T04:39:44.854968",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
