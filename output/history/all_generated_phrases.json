@@ -20218,9 +20218,30 @@
       "transliteration": "O-fre-se un sa-LOO-do KA-lee-do, ee res-PI-ra",
       "category": "Joy",
       "generated_at": "2026-12-16T04:39:44.854966"
+    },
+    {
+      "english": "Here’s a helpful question to ask",
+      "spanish": "Aquí tienes una pregunta útil que hacer",
+      "transliteration": "A-KEEH tie-nes a-NUH pre- GUN-tah OOL EEL que a-SEHR",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T09:44:57.793262"
+    },
+    {
+      "english": "Practice this sentence, then go for it",
+      "spanish": "Practica esta frase, y lánzate",
+      "transliteration": "Prahk-TEE-kah EHS-tah FRAH-seh, ee yahn-TSAH-teh",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T09:44:57.793276"
+    },
+    {
+      "english": "Say it clearly, people will follow",
+      "spanish": "Dilo claro, y te van a entender",
+      "transliteration": "DEE-lo klah-roh, ee teh vahn ah en-ten-DEHR",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T09:44:57.793278"
     }
   ],
-  "last_updated": "2026-12-16T04:39:44.854968",
+  "last_updated": "2026-12-16T09:44:57.793280",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
