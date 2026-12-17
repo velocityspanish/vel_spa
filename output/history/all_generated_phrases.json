@@ -20281,9 +20281,30 @@
       "transliteration": "SÍ-gue, lo es-TÁS ha-CIEN-do MUY BÍ-en",
       "category": "Confidence",
       "generated_at": "2026-12-16T19:47:32.949052"
+    },
+    {
+      "english": "Take a breath, then keep listening.",
+      "spanish": "Respira y sigue escuchando.",
+      "transliteration": "Res-PI-ra y si-gue es-CHU-chan-do",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T02:06:04.543152"
+    },
+    {
+      "english": "Slow down, your message will land.",
+      "spanish": "Lenta, tu mensaje llegará.",
+      "transliteration": "LEN-ta, tu MEN-sa-he lle-Ga-ra",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T02:06:04.543169"
+    },
+    {
+      "english": "Inhale softly, then speak from calm.",
+      "spanish": "Inhala suave, habla desde la calma.",
+      "transliteration": "I-NA-la SU-a-ve, a-BLA DES-de la CAL-ma",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T02:06:04.543170"
     }
   ],
-  "last_updated": "2026-12-16T19:47:32.949054",
+  "last_updated": "2026-12-17T02:06:04.543172",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
