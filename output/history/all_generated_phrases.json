@@ -20323,9 +20323,30 @@
       "transliteration": "Si te ol-vi-das, aZ una pau-sa.",
       "category": "Wisdom",
       "generated_at": "2026-12-17T09:00:15.520594"
+    },
+    {
+      "english": "Keep going, patience pays off.",
+      "spanish": "Sigue, la paciencia vale la pena.",
+      "transliteration": "Sigge, la pazensia bale la pena",
+      "category": "Patience",
+      "generated_at": "2026-12-17T16:15:42.204046"
+    },
+    {
+      "english": "Don’t force it, let it come.",
+      "spanish": "No lo fuerces, que llegue.",
+      "transliteration": "No lo fuerzes, ke yegue",
+      "category": "Patience",
+      "generated_at": "2026-12-17T16:15:42.204062"
+    },
+    {
+      "english": "Breathe, you’ll find the right word.",
+      "spanish": "Respira, encontrarás la palabra correcta.",
+      "transliteration": "Res-pi-ra, en-kon-tra-ras la pa-la-bra kor-rek-ta",
+      "category": "Patience",
+      "generated_at": "2026-12-17T16:15:42.204064"
     }
   ],
-  "last_updated": "2026-12-17T09:00:15.520596",
+  "last_updated": "2026-12-17T16:15:42.204066",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
