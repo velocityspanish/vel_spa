@@ -20449,9 +20449,30 @@
       "transliteration": "Res-PÍ-ra ON-do, i res-PON-de con KÁl-ma",
       "category": "Positive Life",
       "generated_at": "2026-12-19T08:45:16.562118"
+    },
+    {
+      "english": "You’re learning, not failing—keep trying.",
+      "spanish": "Estás aprendiendo, no fallando, sigue intentando.",
+      "transliteration": "Es-TAS a-pren-dien-do, no fa-LLAN-do, si-GUE in-ten-tan-do",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:21:25.457103"
+    },
+    {
+      "english": "Take a breath, then say the next word.",
+      "spanish": "Respira, y di la siguiente palabra.",
+      "transliteration": "Re-SPI-ra, i de la si-GUI-en-te pa-LA-bra",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:21:25.457118"
+    },
+    {
+      "english": "Slow down, your Spanish will catch up.",
+      "spanish": "Hazlo despacio, tu español te alcanzará.",
+      "transliteration": "A-SO-lo des-pa-CIO, tu es-pan-YOL te al-KAN-sa-ra",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:21:25.457119"
     }
   ],
-  "last_updated": "2026-12-19T08:45:16.562120",
+  "last_updated": "2026-12-19T15:21:25.457121",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
