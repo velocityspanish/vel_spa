@@ -20512,9 +20512,30 @@
       "transliteration": "GRAS-yas por es-ku-CHAR-me con TAN-ta a-ten-SION.",
       "category": "Gratitude",
       "generated_at": "2026-12-20T08:49:50.127587"
+    },
+    {
+      "english": "Keep going, you’re making real progress.",
+      "spanish": "Sigue así, de verdad estás progresando.",
+      "transliteration": "SIGE asÍ, de VERDAD estás PROgreSÁNdo",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:32:28.297392"
+    },
+    {
+      "english": "Slow down, your Spanish will come.",
+      "spanish": "Tranquilo, tu español aparecerá solo.",
+      "transliteration": "TranQUÍlo, tu esPÁñol aPareCÉra SOlo",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:32:28.297407"
+    },
+    {
+      "english": "Nice work, your pronunciation is improving.",
+      "spanish": "¡Bien hecho!, tu pronunciación mejora.",
+      "transliteration": "Bien HEcho, tu proNUnSiaCIÓN MEjoRA",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:32:28.297408"
     }
   ],
-  "last_updated": "2026-12-20T08:49:50.127589",
+  "last_updated": "2026-12-20T15:32:28.297410",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
