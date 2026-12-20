@@ -20491,9 +20491,30 @@
       "transliteration": "Vas muy BIEN, SI-gue, por FA-vor.",
       "category": "Kindness",
       "generated_at": "2026-12-20T00:34:08.792940"
+    },
+    {
+      "english": "Thank you for your time today, sincerely.",
+      "spanish": "Gracias por tu tiempo hoy, de verdad.",
+      "transliteration": "GRAS-yas por too TYEM-po hoy, de VER-dad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:49:50.127568"
+    },
+    {
+      "english": "I’m grateful for your help, really.",
+      "spanish": "Te agradezco mucho tu ayuda, de verdad.",
+      "transliteration": "Te a-GRA-de-sko MOo-cho too A-yoo-da, de VER-dad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:49:50.127585"
+    },
+    {
+      "english": "Thanks for listening to me so carefully.",
+      "spanish": "Gracias por escucharme con tanta atención.",
+      "transliteration": "GRAS-yas por es-ku-CHAR-me con TAN-ta a-ten-SION.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:49:50.127587"
     }
   ],
-  "last_updated": "2026-12-20T00:34:08.792942",
+  "last_updated": "2026-12-20T08:49:50.127589",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
