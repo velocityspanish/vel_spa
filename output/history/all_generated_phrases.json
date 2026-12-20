@@ -20470,9 +20470,30 @@
       "transliteration": "A-SO-lo des-pa-CIO, tu es-pan-YOL te al-KAN-sa-ra",
       "category": "Perseverance",
       "generated_at": "2026-12-19T15:21:25.457119"
+    },
+    {
+      "english": "Thank you, that really helps me today.",
+      "spanish": "Gracias, eso me ayuda mucho hoy.",
+      "transliteration": "GRA-sias, e-so me A-yu-da MU-cho HOY.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T00:34:08.792926"
+    },
+    {
+      "english": "I’m glad you’re here, take your time.",
+      "spanish": "Me alegra que estés aquí, tranquilo.",
+      "transliteration": "Me a-le-GRA ke es-TÉS a-QUI, TRAN-ki-lo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T00:34:08.792938"
+    },
+    {
+      "english": "You’re doing well, keep going, please.",
+      "spanish": "Vas muy bien, sigue, por favor.",
+      "transliteration": "Vas muy BIEN, SI-gue, por FA-vor.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T00:34:08.792940"
     }
   ],
-  "last_updated": "2026-12-19T15:21:25.457121",
+  "last_updated": "2026-12-20T00:34:08.792942",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
