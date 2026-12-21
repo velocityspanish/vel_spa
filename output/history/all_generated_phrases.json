@@ -20554,9 +20554,30 @@
       "transliteration": "Dee la FRAH-se, res-PEE-ra ee son-REE-a",
       "category": "Motivation",
       "generated_at": "2026-12-21T00:58:33.752835"
+    },
+    {
+      "english": "Hope starts small, and it grows.",
+      "spanish": "La esperanza empieza pequeña, y crece.",
+      "transliteration": "La es-peran-sa em-pie-sa pe-que-ña, y cre-se",
+      "category": "Hope",
+      "generated_at": "2026-12-21T09:51:58.997718"
+    },
+    {
+      "english": "Keep going, even when it’s awkward.",
+      "spanish": "Sigue, aunque sea incómodo al principio.",
+      "transliteration": "Si-gue, aun-que sea in-co-mo-do al prin-ci-pio",
+      "category": "Hope",
+      "generated_at": "2026-12-21T09:51:58.997732"
+    },
+    {
+      "english": "Every day, you’re closer to confidence.",
+      "spanish": "Cada día estás más cerca de confiar.",
+      "transliteration": "Ca-da dí-a es-tás más cer-ca de con-fi-ar",
+      "category": "Hope",
+      "generated_at": "2026-12-21T09:51:58.997734"
     }
   ],
-  "last_updated": "2026-12-21T00:58:33.752836",
+  "last_updated": "2026-12-21T09:51:58.997735",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
