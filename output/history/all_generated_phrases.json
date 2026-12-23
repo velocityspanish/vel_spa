@@ -20701,9 +20701,30 @@
       "transliteration": "Suel-tah el ai-re des-pah-see-oh, ablah suah-be",
       "category": "Mindfulness",
       "generated_at": "2026-12-23T09:18:14.342784"
+    },
+    {
+      "english": "Warm greetings can change your whole day.",
+      "spanish": "Un saludo cálido puede cambiar tu día.",
+      "transliteration": "Un salu-do cali-do pue-de cam-biar tu dia",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T17:00:55.747924"
+    },
+    {
+      "english": "Smile, and everything feels a little easier.",
+      "spanish": "Sonríe, y todo se siente más fácil.",
+      "transliteration": "Son-rie, y to-do se sien-te mas fa-cil",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T17:00:55.747939"
+    },
+    {
+      "english": "Take a moment, and breathe out stress.",
+      "spanish": "Toma un momento, y suelta el estrés.",
+      "transliteration": "To-ma un mo-men-to, y suel-ta el es-trés",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T17:00:55.747940"
     }
   ],
-  "last_updated": "2026-12-23T09:18:14.342786",
+  "last_updated": "2026-12-23T17:00:55.747942",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
