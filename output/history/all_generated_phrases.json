@@ -20680,9 +20680,30 @@
       "transliteration": "Too lo vahs ah en-tend-er, kon Tyemp-oh.",
       "category": "Perseverance",
       "generated_at": "2026-12-23T01:59:57.196223"
+    },
+    {
+      "english": "Breathe in, then let go.",
+      "spanish": "Respira, y suelta.",
+      "transliteration": "Reh-spi-rah, ee sool-tah",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:18:14.342767"
+    },
+    {
+      "english": "Feel your feet, stay grounded.",
+      "spanish": "Siente tus pies, quédate en tierra.",
+      "transliteration": "Syen-te toos pies, keh-dah-te en tie-rrah",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:18:14.342783"
+    },
+    {
+      "english": "Exhale slowly, soften your voice.",
+      "spanish": "Suelta el aire despacio, habla suave.",
+      "transliteration": "Suel-tah el ai-re des-pah-see-oh, ablah suah-be",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:18:14.342784"
     }
   ],
-  "last_updated": "2026-12-23T01:59:57.196225",
+  "last_updated": "2026-12-23T09:18:14.342786",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
