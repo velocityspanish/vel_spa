@@ -20659,9 +20659,30 @@
       "transliteration": "Va-mos a man-te-ner el con-tac-to, pro-me-te-me.",
       "category": "Friendship",
       "generated_at": "2026-12-22T17:44:24.832345"
+    },
+    {
+      "english": "Keep going, one conversation at a time.",
+      "spanish": "Sigue, una conversación a la vez.",
+      "transliteration": "Sigge, oo-na kon-ber-sah-sy-on ah la Vez.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T01:59:57.196205"
+    },
+    {
+      "english": "It’s okay to stumble, keep talking.",
+      "spanish": "No pasa nada si tropiezas, sigue hablando.",
+      "transliteration": "No pahr-sah nah-dah si tro-pye-sas, sigge ah-blan-doh.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T01:59:57.196220"
+    },
+    {
+      "english": "You’ll get it, just give it time.",
+      "spanish": "Tú lo vas a entender, con tiempo.",
+      "transliteration": "Too lo vahs ah en-tend-er, kon Tyemp-oh.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T01:59:57.196223"
     }
   ],
-  "last_updated": "2026-12-22T17:44:24.832348",
+  "last_updated": "2026-12-23T01:59:57.196225",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
