@@ -20722,9 +20722,30 @@
       "transliteration": "To-ma un mo-men-to, y suel-ta el es-trés",
       "category": "Happiness",
       "generated_at": "2026-12-23T17:00:55.747940"
+    },
+    {
+      "english": "Thanks for helping me today, seriously.",
+      "spanish": "Gracias por ayudarme hoy, en serio.",
+      "transliteration": "GRA-syas por a-YU-dar-me Oi, en SE-ree-soh.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:48.639955"
+    },
+    {
+      "english": "I appreciate your time, thank you.",
+      "spanish": "Aprecio tu tiempo, gracias.",
+      "transliteration": "Ah-PREH-syo too TYEM-po, GRA-syas.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:48.639972"
+    },
+    {
+      "english": "That was kind of you, thank you.",
+      "spanish": "Fue muy amable de tu parte, gracias.",
+      "transliteration": "FWE moo-ee AH-ma-bleh de too PAR-te, GRA-syas.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:48.639973"
     }
   ],
-  "last_updated": "2026-12-23T17:00:55.747942",
+  "last_updated": "2026-12-24T02:18:48.639976",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
