@@ -20743,9 +20743,30 @@
       "transliteration": "FWE moo-ee AH-ma-bleh de too PAR-te, GRA-syas.",
       "category": "Gratitude",
       "generated_at": "2026-12-24T02:18:48.639973"
+    },
+    {
+      "english": "I forgive you, and I’m not bitter.",
+      "spanish": "Te perdono, y no estoy amargado.",
+      "transliteration": "Te PER-do-no, y no es-toy a-MAR-ga-do",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T09:36:04.721372"
+    },
+    {
+      "english": "Forgiveness feels lighter, right now.",
+      "spanish": "Perdonar se siente más ligero, ahora.",
+      "transliteration": "Per-do-nar se sien-te más LIE-roe, A-ho-ra",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T09:36:04.721386"
+    },
+    {
+      "english": "Let it go, it’s in the past.",
+      "spanish": "Suelta eso, es cosa del pasado.",
+      "transliteration": "SUEL-ta e-so, es co-sa del pa-SA-do",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T09:36:04.721387"
     }
   ],
-  "last_updated": "2026-12-24T02:18:48.639976",
+  "last_updated": "2026-12-24T09:36:04.721388",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
