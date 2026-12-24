@@ -20764,9 +20764,30 @@
       "transliteration": "SUEL-ta e-so, es co-sa del pa-SA-do",
       "category": "Forgiveness",
       "generated_at": "2026-12-24T09:36:04.721387"
+    },
+    {
+      "english": "Be brave, ask what you need.",
+      "spanish": "Sé valiente, pregunta lo que necesitas.",
+      "transliteration": "Seh vah-LYEN-teh, pre-GUN-tah loh keh seh-see-tes",
+      "category": "Courage",
+      "generated_at": "2026-12-24T17:00:22.322881"
+    },
+    {
+      "english": "Try again, you’re making progress.",
+      "spanish": "Inténtalo de nuevo, vas mejorando.",
+      "transliteration": "In-TEN-tah-loh deh NWEH-voh, vahs meh-jor-AHN-doh",
+      "category": "Courage",
+      "generated_at": "2026-12-24T17:00:22.322893"
+    },
+    {
+      "english": "You’ve got this, say it clearly.",
+      "spanish": "Tú puedes, díselo con claridad.",
+      "transliteration": "Too pway-des, DEE-seh-loh con kla-ree-DAD",
+      "category": "Courage",
+      "generated_at": "2026-12-24T17:00:22.322895"
     }
   ],
-  "last_updated": "2026-12-24T09:36:04.721388",
+  "last_updated": "2026-12-24T17:00:22.322897",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
