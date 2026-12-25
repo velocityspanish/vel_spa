@@ -20806,9 +20806,30 @@
       "transliteration": "Di por favor, i se abrén puertás",
       "category": "Joy",
       "generated_at": "2026-12-25T02:14:13.168131"
+    },
+    {
+      "english": "Relax your jaw, you’re safe.",
+      "spanish": "Relaja la mandíbula, estás a salvo.",
+      "transliteration": "Re-LA-ha la man-DÍ-bu-la, es-TÁS a SAl-vo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-25T09:39:11.607763"
+    },
+    {
+      "english": "Take a breath, and let go.",
+      "spanish": "Respira y suelta el aire.",
+      "transliteration": "Res-PÍ-ra y SUEL-ta el AI-re.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-25T09:39:11.607778"
+    },
+    {
+      "english": "Slow down, your body knows.",
+      "spanish": "Vas despacio, tu cuerpo lo sabe.",
+      "transliteration": "Vas DES-pa-cio, tu KUER-po lo SA-be.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-25T09:39:11.607779"
     }
   ],
-  "last_updated": "2026-12-25T02:14:13.168133",
+  "last_updated": "2026-12-25T09:39:11.607780",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
