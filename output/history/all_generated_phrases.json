@@ -20848,9 +20848,30 @@
       "transliteration": "U-sa-lo al pe-dir, es sen-ci-llo.",
       "category": "Purpose",
       "generated_at": "2026-12-25T17:01:23.911938"
+    },
+    {
+      "english": "You’re learning fast, keep going.",
+      "spanish": "Estás aprendiendo rápido, sigue así.",
+      "transliteration": "Ehs-TAHS ah-pren-DEN-do RAH-pih-doh, SYEH-gay ah-SI",
+      "category": "Growth",
+      "generated_at": "2026-12-26T02:04:58.659702"
+    },
+    {
+      "english": "Nice, that sounded really clear.",
+      "spanish": "Bien, sonó muy claro.",
+      "transliteration": "BYEEN, soh-NOH moo-ee KLAH-roh",
+      "category": "Growth",
+      "generated_at": "2026-12-26T02:04:58.659717"
+    },
+    {
+      "english": "Try again, with a little patience.",
+      "spanish": "Inténtalo otra vez, con paciencia.",
+      "transliteration": "In-TEN-tah-loh OH-trah byez, kohn pah-TYEN-syah",
+      "category": "Growth",
+      "generated_at": "2026-12-26T02:04:58.659718"
     }
   ],
-  "last_updated": "2026-12-25T17:01:23.911940",
+  "last_updated": "2026-12-26T02:04:58.659719",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
