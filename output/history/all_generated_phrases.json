@@ -20932,9 +20932,30 @@
       "transliteration": "Los e-rro-res son nor-ma-les, no te lo to-mes.",
       "category": "Strength",
       "generated_at": "2026-12-27T01:16:25.041003"
+    },
+    {
+      "english": "You’re understood, even if it’s imperfect.",
+      "spanish": "Te entienden, aunque sea imperfecto.",
+      "transliteration": "Te en-tienden, aun-que sea im-per-fec-to",
+      "category": "Success",
+      "generated_at": "2026-12-27T09:35:27.930913"
+    },
+    {
+      "english": "Nice! Try again with a bigger smile.",
+      "spanish": "¡Bien! Vuelve a intentarlo, con más sonrisa.",
+      "transliteration": "Bien, vuel-ve a in-ten-tar-lo, con mas son-ri-sa",
+      "category": "Success",
+      "generated_at": "2026-12-27T09:35:27.930926"
+    },
+    {
+      "english": "Great job, you kept the conversation going.",
+      "spanish": "Buen trabajo, seguiste la conversación.",
+      "transliteration": "Buen tra-bá-ho, se-guis-te la con-ver-sa-ción",
+      "category": "Success",
+      "generated_at": "2026-12-27T09:35:27.930928"
     }
   ],
-  "last_updated": "2026-12-27T01:16:25.041005",
+  "last_updated": "2026-12-27T09:35:27.930929",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
