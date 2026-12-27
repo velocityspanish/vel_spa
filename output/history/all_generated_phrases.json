@@ -20911,9 +20911,30 @@
       "transliteration": "Di eso con seguridad, bien claro",
       "category": "Confidence",
       "generated_at": "2026-12-26T16:00:30.619707"
+    },
+    {
+      "english": "You’re stronger than this moment, keep going.",
+      "spanish": "Eres más fuerte que este momento, sigue.",
+      "transliteration": "E-res mas fuer-te que es-te mo-men-to, si-gue.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T01:16:25.040983"
+    },
+    {
+      "english": "Put your fear aside, speak anyway.",
+      "spanish": "Deja el miedo atrás, habla igual.",
+      "transliteration": "De-ja el mie-do a-tras, ha-blai-gual.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T01:16:25.041000"
+    },
+    {
+      "english": "Mistakes are normal, don’t take them personally.",
+      "spanish": "Los errores son normales, no te lo tomes.",
+      "transliteration": "Los e-rro-res son nor-ma-les, no te lo to-mes.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T01:16:25.041003"
     }
   ],
-  "last_updated": "2026-12-26T16:00:30.619709",
+  "last_updated": "2026-12-27T01:16:25.041005",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
