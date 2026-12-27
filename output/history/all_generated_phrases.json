@@ -20953,9 +20953,30 @@
       "transliteration": "Buen tra-bá-ho, se-guis-te la con-ver-sa-ción",
       "category": "Success",
       "generated_at": "2026-12-27T09:35:27.930928"
+    },
+    {
+      "english": "Thank you, you really helped me.",
+      "spanish": "Gracias, me ayudaste mucho.",
+      "transliteration": "GRA-syas, me ah-yoo-daste MO-cho.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T16:47:06.442252"
+    },
+    {
+      "english": "I appreciate your patience, truly.",
+      "spanish": "Gracias por tu paciencia, de verdad.",
+      "transliteration": "GRA-syas por too pa-SIEN-sya, de VER-dad.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T16:47:06.442267"
+    },
+    {
+      "english": "Go ahead, take your time, please.",
+      "spanish": "Adelante, tómate tu tiempo, por favor.",
+      "transliteration": "A-DE-lan-te, TO-ma-te too TIEM-po, por fa-VOR.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T16:47:06.442268"
     }
   ],
-  "last_updated": "2026-12-27T09:35:27.930929",
+  "last_updated": "2026-12-27T16:47:06.442269",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
