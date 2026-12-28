@@ -20974,9 +20974,30 @@
       "transliteration": "A-DE-lan-te, TO-ma-te too TIEM-po, por fa-VOR.",
       "category": "Kindness",
       "generated_at": "2026-12-27T16:47:06.442268"
+    },
+    {
+      "english": "Take your time, you’re doing it.",
+      "spanish": "Tómate tu tiempo, lo estás logrando.",
+      "transliteration": "Toh-MAH-teh soo tee-EM-po, loh ahs LOTRAN-do",
+      "category": "Patience",
+      "generated_at": "2026-12-28T01:58:40.572925"
+    },
+    {
+      "english": "No pasa nada, sigue intentando.",
+      "spanish": "No pasa nada, sigue intentando.",
+      "transliteration": "Noh PAH-sah NAH-dah, see-geh in-tin- TAN-doh",
+      "category": "Patience",
+      "generated_at": "2026-12-28T01:58:40.572944"
+    },
+    {
+      "english": "It’s okay to repeat, calmly.",
+      "spanish": "No pasa nada si repites, con calma.",
+      "transliteration": "Noh PAH-sah NAH-dah see reh-PEE-tehs, kohn KAHL-mah",
+      "category": "Patience",
+      "generated_at": "2026-12-28T01:58:40.572945"
     }
   ],
-  "last_updated": "2026-12-27T16:47:06.442269",
+  "last_updated": "2026-12-28T01:58:40.572947",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
