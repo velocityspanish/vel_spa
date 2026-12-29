@@ -21079,9 +21079,30 @@
       "transliteration": "As una pauza un segundo, sighe.",
       "category": "Balance",
       "generated_at": "2026-12-29T10:10:52.829876"
+    },
+    {
+      "english": "Try this, you’re welcome here.",
+      "spanish": "Prueba esto, estás bienvenido.",
+      "transliteration": "Prue-ba es-to, es-tás bie-nve-ni-do.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T17:41:46.878177"
+    },
+    {
+      "english": "Start with a smile, it helps.",
+      "spanish": "Empieza con una sonrisa, ayuda mucho.",
+      "transliteration": "Em-pie-za con u-na so-nri-sa, a-yu-da mu-cho.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T17:41:46.878192"
+    },
+    {
+      "english": "Say it kindly, and breathe.",
+      "spanish": "Dilo con cariño, y respira.",
+      "transliteration": "Di-lo con ca-ri-ño, y res-pi-ra.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T17:41:46.878193"
     }
   ],
-  "last_updated": "2026-12-29T10:10:52.829878",
+  "last_updated": "2026-12-29T17:41:46.878194",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
