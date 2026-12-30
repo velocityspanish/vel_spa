@@ -21121,9 +21121,30 @@
       "transliteration": "Loh EHR-ro-res PA-san, APREN-deh deh EL-los",
       "category": "Growth",
       "generated_at": "2026-12-30T02:30:45.164758"
+    },
+    {
+      "english": "Exhale slowly, unclench your jaw.",
+      "spanish": "Exhala despacio, suelta la mandíbula.",
+      "transliteration": "EKS-ha-la des-pah-syo, SWEL-ta la man-dee-BU-la.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T10:01:48.655893"
+    },
+    {
+      "english": "Let your breath settle, then speak.",
+      "spanish": "Deja que la respiración se asiente y habla.",
+      "transliteration": "DE-ha keh la res-pee-rah-SYON seh ah-SYEHN-te y AH-bla.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T10:01:48.655910"
+    },
+    {
+      "english": "Notice tension, release it gently now.",
+      "spanish": "Siente la tensión, suéltala con suavidad.",
+      "transliteration": "Sien-te la TEN-syón, SWEEL-ta-la kon soo-ah-vee-DAD.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T10:01:48.655913"
     }
   ],
-  "last_updated": "2026-12-30T02:30:45.164760",
+  "last_updated": "2026-12-30T10:01:48.655915",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
