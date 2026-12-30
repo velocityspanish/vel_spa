@@ -21142,9 +21142,30 @@
       "transliteration": "Sien-te la TEN-syón, SWEEL-ta-la kon soo-ah-vee-DAD.",
       "category": "Mindfulness",
       "generated_at": "2026-12-30T10:01:48.655913"
+    },
+    {
+      "english": "Meet me tonight, let me hold you.",
+      "spanish": "Ven a verme esta noche, abrázame.",
+      "transliteration": "Bén a bérme esta nóche, abrázame",
+      "category": "Love",
+      "generated_at": "2026-12-30T17:27:29.931499"
+    },
+    {
+      "english": "My heart settles when I hear you.",
+      "spanish": "Mi corazón se calma cuando te escucho.",
+      "transliteration": "Mi koraZÓN se kalma kuando te esKUCHO",
+      "category": "Love",
+      "generated_at": "2026-12-30T17:27:29.931511"
+    },
+    {
+      "english": "Stay with me, don’t go far.",
+      "spanish": "Quédate conmigo, no te vayas lejos.",
+      "transliteration": "Quédate konmigo, no te vayás léjos",
+      "category": "Love",
+      "generated_at": "2026-12-30T17:27:29.931513"
     }
   ],
-  "last_updated": "2026-12-30T10:01:48.655915",
+  "last_updated": "2026-12-30T17:27:29.931514",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
