@@ -21100,9 +21100,30 @@
       "transliteration": "Di-lo con ca-ri-ño, y res-pi-ra.",
       "category": "Joy",
       "generated_at": "2026-12-29T17:41:46.878193"
+    },
+    {
+      "english": "Start small, and keep going today.",
+      "spanish": "Empieza con poco, y sigue hoy.",
+      "transliteration": "Em-PEE-sah con PO-co, ee SYEH-ghe HOY",
+      "category": "Growth",
+      "generated_at": "2026-12-30T02:30:45.164743"
+    },
+    {
+      "english": "Great, try another sentence, calmly.",
+      "spanish": "Bien, prueba otra frase, con calma.",
+      "transliteration": "Byeh, PWAEH-bah OHT-rah FRA-se, con KAL-mah",
+      "category": "Growth",
+      "generated_at": "2026-12-30T02:30:45.164756"
+    },
+    {
+      "english": "Mistakes happen, learn from them kindly.",
+      "spanish": "Los errores pasan, aprende de ellos.",
+      "transliteration": "Loh EHR-ro-res PA-san, APREN-deh deh EL-los",
+      "category": "Growth",
+      "generated_at": "2026-12-30T02:30:45.164758"
     }
   ],
-  "last_updated": "2026-12-29T17:41:46.878194",
+  "last_updated": "2026-12-30T02:30:45.164760",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
