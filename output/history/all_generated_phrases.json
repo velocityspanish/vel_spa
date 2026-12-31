@@ -21184,9 +21184,30 @@
       "transliteration": "Praktika despacio, y sigue adelante.",
       "category": "Courage",
       "generated_at": "2026-12-31T02:16:07.368667"
+    },
+    {
+      "english": "Thank you for your kindness today, seriously.",
+      "spanish": "Gracias por tu amabilidad hoy, en serio.",
+      "transliteration": "Grah-syahs por too ah-ma-bi-lee-dad oy, en SYE-ree-soh.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T09:56:33.659276"
+    },
+    {
+      "english": "I appreciate you, thank you so much.",
+      "spanish": "Te agradezco, gracias de verdad.",
+      "transliteration": "Teh ah-grah-dehs-koh, grah-syahs deh VEHR-dad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T09:56:33.659292"
+    },
+    {
+      "english": "Thanks for being so helpful, really.",
+      "spanish": "Gracias por ser tan servicial, de verdad.",
+      "transliteration": "Grah-syahs por mehr tahn ser-vee-see-al, deh VEHR-dad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T09:56:33.659293"
     }
   ],
-  "last_updated": "2026-12-31T02:16:07.368669",
+  "last_updated": "2026-12-31T09:56:33.659294",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
