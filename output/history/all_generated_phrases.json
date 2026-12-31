@@ -21205,9 +21205,30 @@
       "transliteration": "Grah-syahs por mehr tahn ser-vee-see-al, deh VEHR-dad.",
       "category": "Gratitude",
       "generated_at": "2026-12-31T09:56:33.659293"
+    },
+    {
+      "english": "Keep going, even with mistakes, please.",
+      "spanish": "Sigue adelante, con errores, por favor.",
+      "transliteration": "Si-GE a-delAN-te, kon E-ro-res, por fa-VOR",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T17:41:40.746687"
+    },
+    {
+      "english": "Stumble a bit, then try again.",
+      "spanish": "Tropieza un poco, y vuelve a intentar.",
+      "transliteration": "Tro-PÉ-sa un PO-ko, i vuel-ve a in-ten-TAR",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T17:41:40.746702"
+    },
+    {
+      "english": "Don’t quit, learning takes time, really.",
+      "spanish": "No te rindas, aprender lleva tiempo, de verdad.",
+      "transliteration": "No te RIN-das, a-pren-DER lle-va TIEM-po, de ve-RA-dad",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T17:41:40.746705"
     }
   ],
-  "last_updated": "2026-12-31T09:56:33.659294",
+  "last_updated": "2026-12-31T17:41:40.746707",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
