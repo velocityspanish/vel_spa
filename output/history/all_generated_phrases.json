@@ -21268,9 +21268,30 @@
       "transliteration": "Bjen! No ten-GAS MIE-do a e-ki-VO-car-te, si-GUE",
       "category": "Success",
       "generated_at": "2027-01-01T10:25:13.213041"
+    },
+    {
+      "english": "Keep going, you’re getting stronger.",
+      "spanish": "Sigue adelante, te estás fortaleciendo.",
+      "transliteration": "SI-gue a-DYAN-te, te es-tas for-tle-Syen-do",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T17:55:42.083962"
+    },
+    {
+      "english": "Trust yourself, say it with ease.",
+      "spanish": "Confía en ti, dilo con calma.",
+      "transliteration": "Kon-FI-a en ti, di-lo kon KAR-ma",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T17:55:42.083975"
+    },
+    {
+      "english": "You can do it, step by step.",
+      "spanish": "Puedes hacerlo, paso a paso.",
+      "transliteration": "PU-e-des a-sER-lo, PA-so a PA-so",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T17:55:42.083977"
     }
   ],
-  "last_updated": "2027-01-01T10:25:13.213043",
+  "last_updated": "2027-01-01T17:55:42.083979",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
