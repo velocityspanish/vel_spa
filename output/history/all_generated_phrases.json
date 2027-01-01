@@ -21247,9 +21247,30 @@
       "transliteration": "AS oo-nah kon-EK-syohn, ee SEE-gye ah-de-LAN-te",
       "category": "Inspiration",
       "generated_at": "2027-01-01T02:31:23.215309"
+    },
+    {
+      "english": "You’re making progress, one conversation at a time.",
+      "spanish": "Estás avanzando, una charla a la vez.",
+      "transliteration": "Es-TAS a-BAN-san-do, OO-na CHAHR-la a la VEZ",
+      "category": "Success",
+      "generated_at": "2027-01-01T10:25:13.213024"
+    },
+    {
+      "english": "Great job, keep your sentences simple.",
+      "spanish": "Buen trabajo, mantén tus frases simples.",
+      "transliteration": "Bwen tra-BA-ho, man-ten tus FRA-ses SIM-ples",
+      "category": "Success",
+      "generated_at": "2027-01-01T10:25:13.213039"
+    },
+    {
+      "english": "Nice! Don’t fear mistakes, just keep moving.",
+      "spanish": "¡Bien! No tengas miedo a equivocarte, sigue.",
+      "transliteration": "Bjen! No ten-GAS MIE-do a e-ki-VO-car-te, si-GUE",
+      "category": "Success",
+      "generated_at": "2027-01-01T10:25:13.213041"
     }
   ],
-  "last_updated": "2027-01-01T02:31:23.215311",
+  "last_updated": "2027-01-01T10:25:13.213043",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
