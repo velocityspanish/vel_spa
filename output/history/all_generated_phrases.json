@@ -21289,9 +21289,30 @@
       "transliteration": "PU-e-des a-sER-lo, PA-so a PA-so",
       "category": "Confidence",
       "generated_at": "2027-01-01T17:55:42.083977"
+    },
+    {
+      "english": "Hope grows when you keep trying.",
+      "spanish": "La esperanza crece cuando sigues intentando.",
+      "transliteration": "La e-SPER-an-sa kRE-se kuan-do SI-gues in-ten-tan-do",
+      "category": "Hope",
+      "generated_at": "2027-01-02T02:29:22.553990"
+    },
+    {
+      "english": "You’re learning, even if it feels slow.",
+      "spanish": "Estás aprendiendo, aunque parezca lento.",
+      "transliteration": "Es-TAS aPREN-dien-do, aUN-ke pa-rez-ca LEN-to",
+      "category": "Hope",
+      "generated_at": "2027-01-02T02:29:22.554004"
+    },
+    {
+      "english": "Make room for mistakes, they teach.",
+      "spanish": "Haz espacio para los errores, enseñan.",
+      "transliteration": "As ESPA-sio pa-ra los E-ro-res, en-SE-ñan",
+      "category": "Hope",
+      "generated_at": "2027-01-02T02:29:22.554005"
     }
   ],
-  "last_updated": "2027-01-01T17:55:42.083979",
+  "last_updated": "2027-01-02T02:29:22.554007",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
