@@ -21310,9 +21310,30 @@
       "transliteration": "As ESPA-sio pa-ra los E-ro-res, en-SE-ñan",
       "category": "Hope",
       "generated_at": "2027-01-02T02:29:22.554005"
+    },
+    {
+      "english": "I forgive you, I’m letting go.",
+      "spanish": "Te perdono, y suelto eso.",
+      "transliteration": "Te per-dó-no, i suel-to a-so.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T09:43:33.746782"
+    },
+    {
+      "english": "It hurt, but I’m choosing peace.",
+      "spanish": "Me dolió, pero elijo la paz.",
+      "transliteration": "Me do-lió, pe-ro e-lei-go la paz.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T09:43:33.746798"
+    },
+    {
+      "english": "I release the anger, right now.",
+      "spanish": "Suelto la ira, ahora mismo.",
+      "transliteration": "Suel-to lai-ra, a-ho-ra mis-mo.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T09:43:33.746801"
     }
   ],
-  "last_updated": "2027-01-02T02:29:22.554007",
+  "last_updated": "2027-01-02T09:43:33.746802",
   "used_english": [
     "small phrase, big respect.",
     "future you speaks spanish.",
